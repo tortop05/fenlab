@@ -1,0 +1,63 @@
+    <!DOCTYPE html>
+    <html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>yusuf toprak</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="dis-cerceve">
+            <header>
+                <h1>SANAL LAB 🧪</h1>
+            
+            </header>
+
+            <main class="laboratuvar-alan">
+                <aside class="malzeme-deposu">
+                    <h3>📦 Malzemeler</h3>
+                    <div class="buton-grubu">
+                        <button class="btn asit-btn" onclick="maddeEkle('asit')">Seyreltik Asit</button>
+                        <button class="btn baz-btn" onclick="maddeEkle('baz')">Seyreltik Baz</button>
+                        <button class="btn sirke-btn" onclick="maddeEkle('sirke')">Sirke</button>
+                        <button class="btn limon-btn" onclick="maddeEkle('limon')">Limon Suyu</button>
+                        <button class="btn sabun-btn" onclick="maddeEkle('sabun')">Sabunlu Su</button>
+                        <button class="btn su-btn" onclick="maddeEkle('su')">Saf Su</button>
+                        <button class="btn toz-btn" onclick="maddeEkle('karbonat')">Karbonat</button>
+                        <button class="btn metal-btn" onclick="maddeEkle('magnezyum')">Magnezyum</button>
+                        <button class="btn ind-btn" onclick="maddeEkle('fenol')">Fenolftalein</button>
+                        <button class="btn ind-btn" onclick="maddeEkle('metil')">Metil Oranj</button>
+                    </div>
+                    <hr>
+                    <h3>⚙️ Kontroller</h3>
+                    <button id="isiti-buton" class="btn isi-btn" onclick="isiyiDegistir()">Isıtıcıyı Aç</button>
+                    <button class="btn sifirla-btn" onclick="laboratuvariTemizle()">Sıfırla</button>
+                </aside>
+
+                <section class="deney-masasi">
+                    <div class="gostergeler">
+                        <div class="bilgi-kutusu">Sıcaklık: <span id="sicaklik-ekran">25</span>°C</div>
+                        <div class="bilgi-kutusu">pH: <span id="ph-ekran">7.0</span></div>
+                    </div>
+
+                    <div class="duzenek">
+                        <div id="beher" class="beher-kap">
+                            <div id="sivi-katmani" class="sivi"></div>
+                            <div id="kabarcik-alani" class="kabarcik-kutusu"></div>
+                            <div id="buhar-alani" class="buhar-kutusu"></div>
+                        </div>
+                        <div id="alev" class="alev-animasyonu"></div>
+                        <div class="ayaklik"></div>
+                    </div>
+
+                    <div id="bilgi-ekrani" class="geri-bildirim">
+                        Malzeme seçerek deneye başla!
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
